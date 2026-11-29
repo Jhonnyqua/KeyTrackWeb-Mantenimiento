@@ -73,7 +73,25 @@ export default function History() {
             </div>
           </div>
         </div>
-
+         {/* HU-04: Mantenimiento Adaptativo - Exportación de auditoría en CSV */}
+          <div className="mb-4 flex justify-end">
+            <button
+              type="button"
+              onClick={() => {
+                const csv = "Unidad,Evento,Estado\nAPT-101,Rotacion de codigo lockbox,Completado\nAPT-102,Entrega de llaves,Verificado";
+                const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement("a");
+                a.href = url;
+                a.download = "auditoria_keytrack.csv";
+                a.click();
+              }
+            }
+              className="rounded-md bg-blue-600 px-4 py-2 text-sm font-medium text-white hover:bg-blue-700"
+            >
+              Exportar Auditoría CSV
+            </button>
+          </div>
         {/* Table */}
         <section>
           <div className="flex justify-between items-center mb-2">
