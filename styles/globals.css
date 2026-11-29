@@ -16,3 +16,16 @@ html, body {
 * {
   border-radius: 6px;
 }
+/* HU-03: Mantenimiento Perfectivo UI - Indicadores visuales de estado de lockbox */
+.badge-llave-ok {
+  background-color: #dcfce7;
+  color: #166534;
+  border-radius: 6px;
+  padding: 2px 8px;
+}
+.badge-llave-alerta {
+  background-color: #fee2e2;
+  color: #991b1b;
+  border-radius: 6px;
+  padding: 2px 8px;
+}
