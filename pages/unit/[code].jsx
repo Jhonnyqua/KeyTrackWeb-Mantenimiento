@@ -23,6 +23,9 @@ export default function UnitManagement() {
   const [generatedCode, setGeneratedCode] = useState("");
   const [checks, setChecks] = useState({ clean: false, key: false, verify: false });
 
+  // HU-05: Mantenimiento Preventivo - Validación de asignación obligatoria antes de notificar
+  const validarAsignacion = (responsable) => Boolean(responsable && responsable.trim().length > 0);
+
   // Load unit when code is ready
   useEffect(() => {
     if (code) {
