@@ -39,7 +39,12 @@ export default function Dashboard() {
       <Sidebar />
       <main className="ml-60 flex-1 p-6">
         <nav className="text-text-muted mb-4">OPERACIONES / PROPIEDADES</nav>
-        <h2 className="text-2xl font-semibold text-text mb-2">Panel de Control de Propiedades</h2>
+        <h2 className="text-2xl font-semibold text-text mb-2">Panel de Control de Propiedades
+            {/* HU-02: Mantenimiento Perfectivo - Control de alta de nuevas unidades */}      
+           <div className="mb-4 rounded-md border border-blue-200 bg-blue-50 px-4 py-2 text-sm text-blue-800">
+  Inventario activo sincronizado (Módulo de expansión de unidades habilitado - HU-02).
+           </div> 
+       </h2>
         <p className="text-text-muted mb-6">Supervisa las limpiezas y el estado de las llaves de cada unidad.</p>
 
         {/* Filter */}
