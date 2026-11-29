@@ -1,0 +1,18 @@
+/* globals.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom font import - assuming Inter is installed via @fontsource or via CDN in _document */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+html, body {
+  font-family: 'Inter', sans-serif;
+  background-color: #FFFFFF;
+  color: #111827;
+}
+
+/* Rounded corners default */
+* {
+  border-radius: 6px;
+}
