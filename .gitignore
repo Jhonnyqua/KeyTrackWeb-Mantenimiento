@@ -4,4 +4,9 @@ out/
 .env*.local
 .DS_Store
 evidencias_tarea6/
+*.tsbuildinfo
+next-env.d.ts
+tarea 6-Jhonny Avila.pdf
+tarea 6-Jhonny Avila.docx
+
 
